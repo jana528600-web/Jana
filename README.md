@@ -1,6 +1,6 @@
 # Jana — Claude Code skills
 
-يحتوي هذا المستودع على 864 مهارة لـ Claude Code داخل المجلد `.claude/skills/`،
+يحتوي هذا المستودع على 32 مهارة عامة لـ Claude Code داخل المجلد `.claude/skills/`،
 منقولة من مستودع [ComposioHQ/awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills).
 
 ## الاستخدام
